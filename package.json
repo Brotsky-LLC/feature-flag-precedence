@@ -1,0 +1,20 @@
+{
+  "name": "@brotskyllc/feature-flag-precedence",
+  "version": "0.1.0",
+  "description": "Small, storage-agnostic rules for multi-tenant feature flags: tenant overrides with expiry, scheduled changes, plan grants, global kill switches, parent/child gating, a compact bitmask, and a check that every flag says what kind it is and when to retire it.",
+  "license": "MIT",
+  "author": "Brotsky, LLC",
+  "type": "module",
+  "exports": { ".": "./src/index.ts" },
+  "bin": { "flag-notes": "src/cli.ts" },
+  "files": ["src", "README.md", "LICENSE"],
+  "keywords": ["feature-flags", "feature-toggles", "multi-tenant", "saas", "prisma"],
+  "scripts": {
+    "test": "bun test test",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.2.0",
+    "typescript": "^5.9.0"
+  }
+}
