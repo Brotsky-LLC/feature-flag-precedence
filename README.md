@@ -24,8 +24,7 @@ bun add @brotskyllc/feature-flag-precedence
 # or npm i / pnpm add
 ```
 
-The package ships TypeScript source (`src/index.ts`); Bun, Vite, Next.js and
-tsx consume it directly.
+Ships compiled ESM with type declarations. Node 18+, Bun and any bundler.
 
 ## Precedence
 

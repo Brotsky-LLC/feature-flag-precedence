@@ -1,4 +1,4 @@
-#!/usr/bin/env bun
+#!/usr/bin/env node
 /**
  * Checks the Kind / Retire when notes on a flag enum.
  *
