@@ -4,17 +4,53 @@
   "description": "Small, storage-agnostic rules for multi-tenant feature flags: tenant overrides with expiry, scheduled changes, plan grants, global kill switches, parent/child gating, a compact bitmask, and a check that every flag says what kind it is and when to retire it.",
   "license": "MIT",
   "author": "Brotsky, LLC",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Brotsky-LLC/feature-flag-precedence.git"
+  },
+  "homepage": "https://github.com/Brotsky-LLC/feature-flag-precedence#readme",
+  "bugs": {
+    "url": "https://github.com/Brotsky-LLC/feature-flag-precedence/issues"
+  },
   "type": "module",
-  "exports": { ".": "./src/index.ts" },
-  "bin": { "flag-notes": "src/cli.ts" },
-  "files": ["src", "README.md", "LICENSE"],
-  "keywords": ["feature-flags", "feature-toggles", "multi-tenant", "saas", "prisma"],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "flag-notes": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "keywords": [
+    "feature-flags",
+    "feature-toggles",
+    "multi-tenant",
+    "saas",
+    "prisma"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
   "scripts": {
+    "build": "rm -rf dist && tsup",
     "test": "bun test test",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "bun run build && bun run test"
   },
   "devDependencies": {
     "@types/bun": "^1.2.0",
+    "tsup": "8",
     "typescript": "^5.9.0"
   }
 }
