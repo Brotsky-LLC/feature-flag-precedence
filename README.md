@@ -1,15 +1,14 @@
-# feature-flag-precedence
+# Feature Flag Precedence for multi-tenant apps
+
+`@brotskyllc/feature-flag-precedence` is a TypeScript library for deciding whether a feature is enabled for a tenant at a particular time. It combines global defaults, plan grants, scheduled changes, tenant overrides, and kill switches.
+
+[npm package](https://www.npmjs.com/package/@brotskyllc/feature-flag-precedence) · [License](./LICENSE)
 
 <p>
   <a href="https://www.prlane.com/"><img src="https://www.prlane.com/brand/prlane/prlane-symbol-dark.png" alt="" height="24" align="absmiddle"> Proudly uses PRLane</a>
   &nbsp;·&nbsp;
   <a href="https://www.brotskydesigns.com/"><img src="https://www.brotskydesigns.com/apple-touch-icon.png" alt="" height="24" align="absmiddle"> By Brotsky, LLC</a>
 </p>
-
-Small, storage-agnostic rules for multi-tenant feature flags. You keep your
-flags wherever you like (Postgres, Prisma, a JSON file, Edge Config); this
-package decides what a flag *is* for one tenant at one instant, and keeps the
-list of flags honest.
 
 - **Precedence**: global default, tenant override (with expiry), paid-plan
   grant, and an optional "global off wins" kill switch.
@@ -149,6 +148,12 @@ bun install
 bun test test
 bun run typecheck
 ```
+
+## Frequently asked questions
+
+### Where are feature flags stored?
+
+Keep flags and overrides in your application’s existing database, configuration store, or files. Pass the definitions, tenant inputs, and current time to the resolver.
 
 ## License
 
