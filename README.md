@@ -17,11 +17,12 @@ list of flags honest.
 
 No runtime dependencies. MIT licensed.
 
+Built for [MyGuardForce](https://www.myguardforce.com) by [Brotsky, LLC](https://www.brotskydesigns.com). Pull requests are managed with [PRLane](https://www.prlane.com).
+
 ## Install
 
 ```sh
-bun add @brotskyllc/feature-flag-precedence
-# or npm i / pnpm add
+npm install @brotskyllc/feature-flag-precedence
 ```
 
 Ships compiled ESM with type declarations. Node 18+, Bun and any bundler.
@@ -122,7 +123,7 @@ Kinds are `module`, `tab`, `add-on`, `rollout` and `platform switch`
 that stays forever says why with `Never: <reason>`.
 
 ```sh
-bunx flag-notes prisma/schema/featureFlag.prisma --baseline flag-notes-baseline.json
+npm exec -- flag-notes prisma/schema/featureFlag.prisma --baseline flag-notes-baseline.json
 ```
 
 The baseline is a JSON array of flags that predate the rule. It only shrinks:
