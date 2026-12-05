@@ -1,5 +1,11 @@
 # feature-flag-precedence
 
+<p>
+  <a href="https://www.prlane.com/"><img src="https://www.prlane.com/brand/prlane/prlane-symbol-dark.png" alt="" height="24" align="absmiddle"> Proudly uses PRLane</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.brotskydesigns.com/"><img src="https://www.brotskydesigns.com/apple-touch-icon.png" alt="" height="24" align="absmiddle"> By Brotsky, LLC</a>
+</p>
+
 Small, storage-agnostic rules for multi-tenant feature flags. You keep your
 flags wherever you like (Postgres, Prisma, a JSON file, Edge Config); this
 package decides what a flag *is* for one tenant at one instant, and keeps the
@@ -17,7 +23,13 @@ list of flags honest.
 
 No runtime dependencies. MIT licensed.
 
-Built for [MyGuardForce](https://www.myguardforce.com) by [Brotsky, LLC](https://www.brotskydesigns.com). Pull requests are managed with [PRLane](https://www.prlane.com).
+## Used by
+
+<p>
+  <a href="https://www.myguardforce.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.myguardforce.com/myguardforce-logo-dark.svg"><img src="https://www.myguardforce.com/myguardforce-logo.png" alt="" height="24" align="absmiddle"></picture> MyGuardForce</a>
+</p>
+
+MyGuardForce uses the original feature flag rules to resolve tenant access.
 
 ## Install
 
